@@ -1,0 +1,8 @@
+__pycache__/
+.env
+.streamlit/
+*.pt
+*.weights
+*.mp4
+*.zip
+potholesdetect/
